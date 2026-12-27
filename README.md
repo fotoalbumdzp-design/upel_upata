@@ -1,6 +1,6 @@
 # FotoAlbumDzp — Galería Fotográfica (Google Drive + Vercel)
 
-Aplicación web moderna, minimalista y Mobile-First para la entrega profesional de galerías fotográficas de eventos y sesiones (**Graduación UPEL CB 2026**). Organiza los álbumes automáticamente por **carpetas de Google Drive**, carga miniaturas ligeras (`=w800`) bajo demanda y permite descargar las fotos originales o la selección completa en máxima resolución.
+Aplicación web moderna, minimalista y Mobile-First para la entrega profesional de galerías fotográficas de eventos y sesiones (**Graduación UPEL UPATA 2026**). Organiza los álbumes automáticamente por **carpetas de Google Drive**, carga miniaturas ligeras (`=w800`) bajo demanda y permite descargar las fotos originales o la selección completa en máxima resolución.
 
 ---
 
@@ -12,7 +12,7 @@ Aplicación web moderna, minimalista y Mobile-First para la entrega profesional 
 - **Descarga de seleccionadas**: botón **Descargar** en la barra flotante que abre un panel con descarga automática secuencial, progreso en tiempo real, botones individuales por foto (ideal en móvil) y exportación de lista `.txt` con enlaces directos.
 - **Envío por WhatsApp y copia de códigos**: barra flotante inferior con mensaje prellenado hacia WhatsApp y botón para copiar la lista exacta de códigos seleccionados.
 - **Visor a pantalla completa (Lightbox)**: navegación con flechas, teclado (`←` / `→` / `Esc` / `F`) y gestos *swipe* en móvil, con botón **Descargar en Alta Calidad** y peso del archivo.
-- **Modo demostración automático**: si no se configura `VITE_GOOGLE_DRIVE_API_KEY`, carga automáticamente 4 carpetas y 12 fotos de ejemplo (`IMG_1001` a `IMG_1012`) de Unsplash.
+- **Modo demostración automático**: si no se configura `VITE_GOOGLE_DRIVE_API_KEY`, carga automáticamente 5 carpetas y 12 fotos de ejemplo (`IMG_1001` a `IMG_1012`) de Unsplash.
 
 ---
 
@@ -47,7 +47,7 @@ npm run preview
    VITE_GOOGLE_DRIVE_API_KEY=AIzaSy_TU_CLAVE_AQUI
    VITE_GOOGLE_DRIVE_FOLDER_ID=ID_DE_LA_CARPETA_PRINCIPAL_DE_DRIVE
    VITE_WHATSAPP_NUMBER=584121234567
-   VITE_DEFAULT_EVENT_TITLE=Graduación UPEL CB 2026
+   VITE_DEFAULT_EVENT_TITLE=Graduación UPEL UPATA 2026
    VITE_DEFAULT_EVENT_DATE=18 de Julio de 2026
    ```
 8. Reinicia `npm run dev` para que Vite tome la nueva configuración.
@@ -66,7 +66,7 @@ Al importar tu repositorio en [Vercel](https://vercel.com/) (framework detectado
 | `VITE_GOOGLE_DRIVE_FOLDER_ID` | Opcional | ID de la carpeta raíz del evento | `1AbCdEfGhIjKlMnOp...` |
 | `VITE_WHATSAPP_NUMBER` | Sí | Número de WhatsApp con código de país (sin `+` ni espacios) | `584121234567` |
 | `VITE_BRAND_NAME` | Opcional | Nombre comercial mostrado en la cabecera | `FotoAlbumDzp` |
-| `VITE_DEFAULT_EVENT_TITLE` | Opcional | Título del evento por defecto | `Graduación UPEL CB 2026` |
+| `VITE_DEFAULT_EVENT_TITLE` | Opcional | Título del evento por defecto | `Graduación UPEL UPATA 2026` |
 | `VITE_DEFAULT_EVENT_DATE` | Opcional | Fecha mostrada en el encabezado | `18 de Julio de 2026` |
 
 El archivo `.env` está en `.gitignore` para evitar subir tu clave al repositorio.
@@ -82,7 +82,7 @@ https://drive.google.com/drive/folders/1AbCdEfGhIjKlMnOpQrStUvWxYz
                                        └──────────── ID ───────────┘
 ```
 
-- **Evento completo con subcarpetas:** sube una carpeta principal (ej. `Graduación UPEL CB 2026`) y dentro crea subcarpetas (`Acto Académico`, `Retratos`, `Familiares`, etc.). Comparte la URL base o `https://tu-galeria.vercel.app/?root=ID_CARPETA_PRINCIPAL`.
+- **Evento completo con subcarpetas:** sube una carpeta principal (ej. `Graduación UPEL UPATA 2026`) y dentro crea subcarpetas (`TITULO`, `MISA`, `FIRMA`, `FAMILIARES`, `AUDITORIO`, etc.). Comparte la URL base o `https://tu-galeria.vercel.app/?root=ID_CARPETA_PRINCIPAL`.
 - **Un álbum específico:** comparte directamente `https://tu-galeria.vercel.app/?folder=ID_DE_SUBCARPETA`.
 - **Carpeta plana (sin subcarpetas):** si la carpeta solo contiene imágenes sueltas, la app abre directamente la galería fotográfica.
 
@@ -101,7 +101,7 @@ src/
 │   ├── FavoritesBar.tsx    # Barra flotante con Descargar, Copiar y WhatsApp
 │   └── ToastContainer.tsx  # Notificaciones toast animadas
 ├── data/
-│   └── events.ts           # Graduación UPEL CB 2026 + 4 carpetas y 12 fotos demo
+│   └── events.ts           # Graduación UPEL UPATA 2026 + 5 carpetas y 12 fotos demo
 ├── hooks/
 │   ├── useFavorites.ts     # Persistencia en localStorage compartida por evento
 │   └── useToast.ts         # Gestión de notificaciones toast

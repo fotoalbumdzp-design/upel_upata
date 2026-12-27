@@ -425,7 +425,7 @@ export function DownloadModal({
                         src={photo.thumbnailUrl}
                         alt={photo.alt}
                         loading="lazy"
-                        className="h-12 w-12 shrink-0 rounded-lg border border-[#242422] object-cover"
+                        className="h-12 w-12 shrink-0 rounded-lg border border-[#242422] object-cover object-top"
                       />
                       <div className="min-w-0">
                         <div className="flex items-center gap-1.5">

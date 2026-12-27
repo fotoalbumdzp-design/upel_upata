@@ -419,7 +419,7 @@ async function fetchFolderPreviewStats(
  * Prioridad:
  *  1. Google Apps Script (VITE_APPS_SCRIPT_URL) — NO requiere Google Cloud Console
  *  2. Google Drive API v3 (VITE_GOOGLE_DRIVE_API_KEY)
- *  3. Modo demostración (4 carpetas y 12 fotos Unsplash)
+ *  3. Modo demostración (5 carpetas y 12 fotos Unsplash)
  */
 export async function fetchEventFolders(
   parentFolderId: string,

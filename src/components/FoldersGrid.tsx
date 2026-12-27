@@ -56,7 +56,7 @@ function FolderCard({ folder, favoriteCount, onSelect }: FolderCardProps) {
               decoding="async"
               onLoad={() => setIsLoaded(true)}
               onError={handleImageError}
-              className={`h-full w-full object-cover transition-all duration-500 ease-out group-hover:scale-[1.05] ${
+              className={`h-full w-full object-cover object-top transition-all duration-500 ease-out group-hover:scale-[1.05] ${
                 isLoaded ? 'opacity-100' : 'opacity-0'
               }`}
             />

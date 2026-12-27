@@ -48,9 +48,21 @@ function GalleryCard({
   const [hasError, setHasError] = useState(false);
   const [justPopped, setJustPopped] = useState(false);
 
-  // Calcula relación de aspecto real para evitar saltos de layout (CLS)
-  const aspectRatio =
-    photo.width && photo.height ? `${photo.width} / ${photo.height}` : '4 / 3';
+  const [naturalRatio, setNaturalRatio] = useState<string | null>(
+    photo.width && photo.height ? `${photo.width} / ${photo.height}` : null
+  );
+
+  // Usa la relación de aspecto real de cada foto (si aún no se conoce, inicia en 4/5
+  // y se ajusta al cargar para mostrar la fotografía completa sin recortar rostros)
+  const aspectRatio = naturalRatio ?? '4 / 5';
+
+  const handleImageLoad = (e: React.SyntheticEvent<HTMLImageElement>) => {
+    const img = e.currentTarget;
+    if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+      setNaturalRatio(`${img.naturalWidth} / ${img.naturalHeight}`);
+    }
+    setIsLoaded(true);
+  };
 
   const handleImageError = () => {
     if (photo.fallbackThumbnailUrl && imgSrc !== photo.fallbackThumbnailUrl) {
@@ -109,9 +121,9 @@ function GalleryCard({
             alt={photo.alt}
             loading="lazy"
             decoding="async"
-            onLoad={() => setIsLoaded(true)}
+            onLoad={handleImageLoad}
             onError={handleImageError}
-            className={`h-full w-full object-cover transition-all duration-500 ease-out group-hover:scale-[1.03] ${
+            className={`h-full w-full object-contain transition-all duration-500 ease-out group-hover:scale-[1.03] ${
               isLoaded ? 'opacity-100' : 'opacity-0'
             }`}
           />

@@ -28,7 +28,7 @@ import type {
   PhotoItem,
 } from './types/gallery';
 
-const PREFERRED_FOLDER_ORDER = ['TITULO', 'FIRMA', 'FAMILIARES', 'AUDITORIO'];
+const PREFERRED_FOLDER_ORDER = ['TITULO', 'MISA', 'FIRMA', 'FAMILIARES', 'AUDITORIO'];
 
 function sortFoldersPreferredOrder(list: DriveFolderItem[]): DriveFolderItem[] {
   const rank = (name: string) => {

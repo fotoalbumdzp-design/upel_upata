@@ -1,6 +1,6 @@
 /**
  * Fondo vectorial de lujo negro mate + franjas geométricas doradas metálicas
- * inspirado en el diseño de referencia de Graduación UPEL CB 2026.
+ * inspirado en el diseño de referencia de Graduación UPEL UPATA 2026.
  */
 export function LuxuryGoldBackground({ variant = 'hero' }: { variant?: 'hero' | 'page' }) {
   const isHero = variant === 'hero';

@@ -21,9 +21,9 @@ export const BRAND_CONFIG = {
  */
 export const EVENTS_CATALOG: EventConfig[] = [
   {
-    id: 'graduacion-upel-cb-2026',
-    folderId: envDefaultFolder || 'demo-graduacion-upel-cb-2026',
-    title: envDefaultTitle || 'Graduación UPEL CB 2026',
+    id: 'graduacion-upel-upata-2026',
+    folderId: envDefaultFolder || 'demo-graduacion-upel-upata-2026',
+    title: envDefaultTitle || 'Graduación UPEL UPATA 2026',
     subtitle: 'Acto Académico y Sesión de Retratos',
     date: envDefaultDate || '18 de Julio de 2026',
     location: 'Ciudad Bolívar, Venezuela',
@@ -43,7 +43,7 @@ export function findEventByFolderId(folderId: string): EventConfig | undefined {
 
 /**
  * Datos de prueba (Mock Data): 12 fotografías de alta calidad de Unsplash
- * organizadas en 4 carpetas de ejemplo (IMG_1001 a IMG_1012). Se cargan
+ * organizadas en 5 carpetas de ejemplo (IMG_1001 a IMG_1012). Se cargan
  * automáticamente cuando VITE_GOOGLE_DRIVE_API_KEY no está definida.
  */
 interface MockPhotoSeed {
@@ -69,8 +69,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.6 MB',
     sizeBytes: 4823450,
     alt: 'Graduados y amigos celebrando juntos al aire libre al atardecer',
-    folderId: 'demo-acto-academico',
-    folderName: 'Acto Académico',
+    folderId: 'demo-titulo',
+    folderName: 'TITULO',
   },
   {
     id: 'mock-1002',
@@ -81,8 +81,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '5.2 MB',
     sizeBytes: 5452595,
     alt: 'Retrato editorial de ceremonia universitaria al aire libre',
-    folderId: 'demo-acto-academico',
-    folderName: 'Acto Académico',
+    folderId: 'demo-titulo',
+    folderName: 'TITULO',
   },
   {
     id: 'mock-1003',
@@ -93,8 +93,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '5.8 MB',
     sizeBytes: 6081740,
     alt: 'Detalle de birrete y diploma en luz cálida',
-    folderId: 'demo-acto-academico',
-    folderName: 'Acto Académico',
+    folderId: 'demo-titulo',
+    folderName: 'TITULO',
   },
   {
     id: 'mock-1004',
@@ -105,8 +105,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.1 MB',
     sizeBytes: 4299161,
     alt: 'Brindis y celebración elegante durante la recepción',
-    folderId: 'demo-retratos',
-    folderName: 'Retratos Oficiales',
+    folderId: 'demo-misa',
+    folderName: 'MISA',
   },
   {
     id: 'mock-1005',
@@ -117,8 +117,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.9 MB',
     sizeBytes: 5138022,
     alt: 'Estudiantes celebrando el cierre de etapa académica',
-    folderId: 'demo-retratos',
-    folderName: 'Retratos Oficiales',
+    folderId: 'demo-firma',
+    folderName: 'FIRMA',
   },
   {
     id: 'mock-1006',
@@ -129,8 +129,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.4 MB',
     sizeBytes: 4613734,
     alt: 'Salón iluminado preparado para el evento de gala',
-    folderId: 'demo-celebracion',
-    folderName: 'Celebración y Gala',
+    folderId: 'demo-auditorio',
+    folderName: 'AUDITORIO',
   },
   {
     id: 'mock-1007',
@@ -141,8 +141,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '5.5 MB',
     sizeBytes: 5767168,
     alt: 'Invitados compartiendo sonrisas durante el brindis',
-    folderId: 'demo-familia-amigos',
-    folderName: 'Familia y Amigos',
+    folderId: 'demo-familiares',
+    folderName: 'FAMILIARES',
   },
   {
     id: 'mock-1008',
@@ -153,8 +153,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.7 MB',
     sizeBytes: 4928307,
     alt: 'Grupo de amigos celebrando juntos al atardecer',
-    folderId: 'demo-familia-amigos',
-    folderName: 'Familia y Amigos',
+    folderId: 'demo-familiares',
+    folderName: 'FAMILIARES',
   },
   {
     id: 'mock-1009',
@@ -165,8 +165,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '6.1 MB',
     sizeBytes: 6396313,
     alt: 'Retrato formal con iluminación natural suave',
-    folderId: 'demo-retratos',
-    folderName: 'Retratos Oficiales',
+    folderId: 'demo-firma',
+    folderName: 'FIRMA',
   },
   {
     id: 'mock-1010',
@@ -177,8 +177,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '5.3 MB',
     sizeBytes: 5557452,
     alt: 'Ambiente festivo con confeti dorado y luces nocturnas',
-    folderId: 'demo-celebracion',
-    folderName: 'Celebración y Gala',
+    folderId: 'demo-auditorio',
+    folderName: 'AUDITORIO',
   },
   {
     id: 'mock-1011',
@@ -189,8 +189,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '4.8 MB',
     sizeBytes: 5033164,
     alt: 'Momento grupal de compañerismo y alegría',
-    folderId: 'demo-familia-amigos',
-    folderName: 'Familia y Amigos',
+    folderId: 'demo-familiares',
+    folderName: 'FAMILIARES',
   },
   {
     id: 'mock-1012',
@@ -201,8 +201,8 @@ const MOCK_PHOTO_SEEDS: MockPhotoSeed[] = [
     size: '5.9 MB',
     sizeBytes: 6186598,
     alt: 'Cierre de gala bajo luces cálidas en escenario principal',
-    folderId: 'demo-celebracion',
-    folderName: 'Celebración y Gala',
+    folderId: 'demo-misa',
+    folderName: 'MISA',
   },
 ];
 
@@ -229,34 +229,42 @@ export const MOCK_PHOTOS: PhotoItem[] = MOCK_PHOTO_SEEDS.map((seed) => {
 
 export const MOCK_FOLDERS: DriveFolderItem[] = [
   {
-    id: 'demo-acto-academico',
-    name: 'Acto Académico',
+    id: 'demo-titulo',
+    name: 'TITULO',
     description: 'Entrega de títulos, birretes y momentos en el podio',
     photoCount: 3,
     coverUrl: MOCK_PHOTOS.find((p) => p.id === 'mock-1001')?.thumbnailUrl,
     isMock: true,
   },
   {
-    id: 'demo-retratos',
-    name: 'Retratos Oficiales',
-    description: 'Sesión individual y retratos editoriales en estudio y exterior',
-    photoCount: 3,
+    id: 'demo-misa',
+    name: 'MISA',
+    description: 'Misa de acción de gracias y momentos especiales de la ceremonia',
+    photoCount: 2,
+    coverUrl: MOCK_PHOTOS.find((p) => p.id === 'mock-1004')?.thumbnailUrl,
+    isMock: true,
+  },
+  {
+    id: 'demo-firma',
+    name: 'FIRMA',
+    description: 'Firma del acta y retratos oficiales de grado',
+    photoCount: 2,
     coverUrl: MOCK_PHOTOS.find((p) => p.id === 'mock-1005')?.thumbnailUrl,
     isMock: true,
   },
   {
-    id: 'demo-familia-amigos',
-    name: 'Familia y Amigos',
+    id: 'demo-familiares',
+    name: 'FAMILIARES',
     description: 'Abrazos, sonrisas y fotos grupales con seres queridos',
     photoCount: 3,
     coverUrl: MOCK_PHOTOS.find((p) => p.id === 'mock-1008')?.thumbnailUrl,
     isMock: true,
   },
   {
-    id: 'demo-celebracion',
-    name: 'Celebración y Gala',
-    description: 'Recepción nocturna, luces, brindis y cierre del evento',
-    photoCount: 3,
+    id: 'demo-auditorio',
+    name: 'AUDITORIO',
+    description: 'Acto central, escenario principal y cierre en el auditorio',
+    photoCount: 2,
     coverUrl: MOCK_PHOTOS.find((p) => p.id === 'mock-1010')?.thumbnailUrl,
     isMock: true,
   },

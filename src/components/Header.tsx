@@ -106,7 +106,7 @@ export function Header({
               </div>
             </div>
 
-            {/* Atajos de navegación superior: Inicio + TITULO + FIRMA + FAMILIARES + AUDITORIO */}
+            {/* Atajos de navegación superior: Inicio + TITULO + MISA + FIRMA + FAMILIARES + AUDITORIO */}
             <div className="flex items-center gap-3">
               {folders.length > 0 && (
                 <nav

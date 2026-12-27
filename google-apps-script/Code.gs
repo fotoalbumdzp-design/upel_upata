@@ -2,7 +2,7 @@
  * FotoAlbumDzp — Puente gratuito de Google Drive (SIN Google Cloud Console ni API Key)
  *
  * Cómo instalarlo o actualizarlo:
- *  1. Abre https://script.google.com/ (o tu "Proyecto sin título" dentro de UPEL CB 2026).
+ *  1. Abre https://script.google.com/ (o tu "Proyecto sin título" dentro de UPEL UPATA 2026).
  *  2. Borra el código anterior y pega TODO el contenido de este archivo.
  *  3. Para actualizar una implementación ya existente:
  *     Implementar → Gestionar implementaciones → lápiz (Editar) → Versión: "Nueva versión" → Implementar.
