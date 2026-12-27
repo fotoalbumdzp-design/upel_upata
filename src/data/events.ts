@@ -26,7 +26,7 @@ export const EVENTS_CATALOG: EventConfig[] = [
     title: envDefaultTitle || 'Graduación UPEL UPATA 2026',
     subtitle: 'Acto Académico y Sesión de Retratos',
     date: envDefaultDate || '18 de Julio de 2026',
-    location: 'Ciudad Bolívar, Venezuela',
+    location: 'Upata, Venezuela',
     brandName: BRAND_CONFIG.name,
     whatsappNumber: BRAND_CONFIG.whatsappNumber,
   },
