@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { DownloadModal } from './components/DownloadModal';
 import { FavoritesBar } from './components/FavoritesBar';
 import { FoldersGrid } from './components/FoldersGrid';
+import { Footer } from './components/Footer';
 import { GalleryGrid } from './components/GalleryGrid';
 import { Header } from './components/Header';
 import { LightboxModal } from './components/LightboxModal';
@@ -419,14 +420,11 @@ export function App() {
         )}
       </main>
 
-      <footer className="relative border-t border-[#D4AF6A]/18 bg-[#0A0A0A]/80 px-4 py-10 text-center backdrop-blur-md sm:px-6">
-        <p className="font-serif text-lg tracking-wide text-[#D4AF6A]">
-          {BRAND_CONFIG.name}
-        </p>
-        <p className="mt-1 text-xs text-[#787872]">
-          {BRAND_CONFIG.tagline} · {event.title}
-        </p>
-      </footer>
+      <Footer
+        brandName={BRAND_CONFIG.name}
+        tagline={BRAND_CONFIG.tagline}
+        eventTitle={event.title}
+      />
 
       <FavoritesBar
         selectedCodes={selectedCodes}
